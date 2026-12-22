@@ -15,4 +15,4 @@ git -c credential.helper= push \
 
 or messing up in troubleshooting nonsense between the conversation.
 
-Setup your system prompt via [AGENTS.md](RemusDBD/422Agents.md/AGENTS.md) at the VERY BEGINNING.
+Setup your system prompt via [AGENTS.md](AGENTS.md) at the VERY BEGINNING.
